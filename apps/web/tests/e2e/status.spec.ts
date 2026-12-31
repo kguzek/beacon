@@ -130,6 +130,7 @@ test("search placeholder cycles visible names with a backspacing caret and respe
     return [boxes[1]!.left - boxes[0]!.right, boxes[2]!.left - boxes[1]!.right];
   });
   expect(gaps[0]).toBeCloseTo(gaps[1]!, 1);
+  await expect(page.locator(".copyright")).toHaveText("© 2026 Konrad Guzek");
 });
 
 test("monitoring failure does not invalidate retained fresh service health", async ({
