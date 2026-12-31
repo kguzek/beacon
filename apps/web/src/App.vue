@@ -633,7 +633,7 @@ onUnmounted(() => {
         ><span>Public status, private monitoring.</span></span
       >
       <span class="copyright"
-        ><a :href="`${repoUrl}/src/branch/main/LICENSE`">© 2026</a>
+        ><a :href="`${repoUrl}/src/branch/main/LICENSE`">© 2026</a>{{ " " }}
         <a
           href="https://www.guzek.uk/?utm_source=beacon&amp;utm_medium=footer&amp;utm_campaign=status_page"
           >Konrad Guzek</a
